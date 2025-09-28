@@ -1,0 +1,226 @@
+[
+  {
+    "chunk_id": "cancellation_policy__0",
+    "file": "cancellation_policy.txt",
+    "chunk_index": 0,
+    "text": "Orders can be canceled within 12 hours of placement before dispatch. To cancel, customers must log into their account, select the order, and click “Cancel.” Once dispatched, cancellation is not possible, but the product may still be eligible for return. Prepaid orders canceled within the time limit are refunded automatically to the original payment method within 3–5 business days. COD cancellations do not involve refunds but prevent future collection attempts. For partial order cancellations, remaining items are shipped normally, and refunds issued accordingly. If a promotional discount was applied, cancellation may affect eligibility, and refunds are adjusted. We reserve the right to cancel orders in case of payment failure, suspected fraud, or inventory unavailability. Customers will be notified via email and SMS in such cases. In rare scenarios, delays in processing refunds may occur due to bank holidays or third-party payment processor issues. For subscription products or recurring deliveries, cancellation must be requested at least 48 hours before the next billing cycle. Customers are encouraged to check order status before submitting cancellation requests.",
+    "word_count": 173
+  },
+  {
+    "chunk_id": "customer_support__0",
+    "file": "customer_support.txt",
+    "chunk_index": 0,
+    "text": "Our customer support team is dedicated to resolving issues quickly and effectively. Customers can reach us via 24/7 live chat, email (support@example.com\n), or phone helpline available Monday–Friday, 9 AM to 6 PM. Queries are categorized into general inquiries, order-related issues, technical problems, and escalations. Our average first-response time is under 2 hours. For urgent concerns like delivery failures or defective products, priority handling ensures resolution within 48 hours. Customers can also track the status of open tickets in their dashboard. Support agents are trained to handle refunds, cancellations, exchanges, and warranty claims. Escalated cases are managed by supervisors with authority to provide exceptions to standard policies. In addition, a self-help knowledge base is available online, covering FAQs, troubleshooting guides, and policy summaries. We continuously improve our processes by gathering feedback through post-resolution surveys. To ensure transparency, we publish quarterly reports on customer satisfaction scores.",
+    "word_count": 145
+  },
+  {
+    "chunk_id": "exchange_policy__0",
+    "file": "exchange_policy.txt",
+    "chunk_index": 0,
+    "text": "We allow exchanges for eligible products within 7 days of delivery, subject to stock availability. Clothing, footwear, and accessories can be exchanged for different sizes or colors. To initiate, customers must log into their accounts, select the order, and click “Request Exchange.” The system will check stock availability and provide options. Exchanges follow the same logistics process as returns: customers receive a prepaid shipping label and must pack items securely. Once we receive and verify the returned item, the replacement is dispatched within 2–3 days. If the requested item is unavailable, customers may choose a refund or store credit. Electronics and personal care products are not eligible for exchange unless defective. Customers must ensure exchanged items are unused and in original packaging. Shipping charges are non-refundable, but replacements are shipped free of charge. Please note, promotional discounts do not apply to exchange orders. We reserve the right to deny exchanges if policy conditions are not met.",
+    "word_count": 156
+  },
+  {
+    "chunk_id": "gift_card_policy__0",
+    "file": "gift_card_policy.txt",
+    "chunk_index": 0,
+    "text": "Gift cards provide flexible gifting options for our customers. Available in denominations from $10 to $500, cards can be purchased online and delivered digitally via email or physically via courier. Digital gift cards are sent instantly, while physical cards take 3–5 business days for delivery. Each card contains a unique code that must be entered during checkout. Balances can be split across multiple purchases until fully used. If a purchase amount exceeds the card value, the remaining balance must be paid through other methods. Gift cards cannot be exchanged for cash, except where required by law. Lost or stolen cards cannot be replaced without proof of purchase. Gift cards expire 12 months after activation, and unused balances at expiry are forfeited. Refunds for items purchased with gift cards are issued as store credit. Customers may combine multiple gift cards in a single transaction. Corporate bulk purchase discounts are available.",
+    "word_count": 149
+  },
+  {
+    "chunk_id": "loyalty_program__0",
+    "file": "loyalty_program.txt",
+    "chunk_index": 0,
+    "text": "Our loyalty program rewards frequent shoppers with exclusive benefits. Customers earn 1 point per $1 spent, and points can be redeemed during checkout at a rate of 100 points = $5 discount. Members also gain access to early sales, birthday rewards, and bonus points during promotional events. The program has three tiers: Silver (0–999 points) Gold (1,000–4,999 points) Platinum (5,000+ points) Gold and Platinum members enjoy free shipping on all orders, priority customer support, and exclusive product previews. Points are valid for 12 months from the date of earning. Returns or cancellations deduct points earned from the original purchase. Points cannot be redeemed for cash or transferred between accounts. Customers can check balances in their account dashboards and opt in for email reminders when points are nearing expiry. Fraudulent or abusive use of the loyalty program may result in suspension. For international members, redemption rates are adjusted based on currency exchange values.",
+    "word_count": 152
+  },
+  {
+    "chunk_id": "payment_methods__0",
+    "file": "payment_methods.txt",
+    "chunk_index": 0,
+    "text": "We support multiple payment methods for customer convenience. These include credit cards (Visa, MasterCard, American Express), debit cards, UPI, PayPal, and net banking. For domestic customers, “Cash on Delivery” (COD) is available for orders under $200, subject to courier availability. International customers must pay through credit card or PayPal. Payments are processed through secure gateways compliant with PCI DSS standards. Once payment is confirmed, customers receive an email invoice along with order confirmation. If a payment fails, the system automatically retries twice before requiring manual intervention. Wallet options, such as Google Pay and Apple Pay, are accepted for eligible devices. We also support “Buy Now, Pay Later” services via select partners, subject to approval. Gift cards issued by our platform can be redeemed online during checkout; partial balances remain usable for future orders. Customers can save cards securely on file for faster checkout, protected with encryption and two-factor authentication. Refunds are issued back to the original payment method, except COD orders, which receive refunds via bank transfer. Customers must ensure correct account details when submitting refund requests, as the company will not be liable for errors.",
+    "word_count": 186
+  },
+  {
+    "chunk_id": "privacy_policy__0",
+    "file": "privacy_policy.txt",
+    "chunk_index": 0,
+    "text": "We are committed to safeguarding customer data. Our privacy policy outlines how information is collected, stored, and used. Personal data such as name, address, email, and payment details is collected only for order processing and communication. We do not sell or share data with third parties without consent, except for courier partners and payment gateways necessary for transaction fulfillment. All sensitive data is encrypted during storage and transmission. Customers can access and update their personal information anytime through their accounts. Marketing emails are sent only to customers who opt in, and unsubscribing is available at any time. Cookies are used to improve site performance, remember login sessions, and personalize recommendations. Customers may disable cookies in browser settings, though functionality may be limited. Data is retained only as long as necessary to fulfill orders or comply with legal obligations. Breach notifications are issued promptly if data security is compromised. Children under 13 are not permitted to create accounts. Customers with privacy concerns may contact our Data Protection Officer.",
+    "word_count": 167
+  },
+  {
+    "chunk_id": "products__0",
+    "file": "products.csv",
+    "chunk_index": 0,
+    "text": "product_id: 1 | product_name: Men's Cotton T-Shirt | category: Clothing | price: 19.99 | stock: 120 | description: 100% cotton round neck t-shirt available in black and white",
+    "word_count": 28
+  },
+  {
+    "chunk_id": "products__1",
+    "file": "products.csv",
+    "chunk_index": 1,
+    "text": "product_id: 2 | product_name: Women's Running Sneakers | category: Footwear | price: 54.99 | stock: 80 | description: Breathable mesh sneakers designed for comfort and performance",
+    "word_count": 26
+  },
+  {
+    "chunk_id": "products__2",
+    "file": "products.csv",
+    "chunk_index": 2,
+    "text": "product_id: 3 | product_name: Smartphone X200 | category: Electronics | price: 599.0 | stock: 35 | description: 5G smartphone with 128GB storage and dual rear cameras",
+    "word_count": 26
+  },
+  {
+    "chunk_id": "products__3",
+    "file": "products.csv",
+    "chunk_index": 3,
+    "text": "product_id: 4 | product_name: Wooden Dining Table | category: Furniture | price: 299.0 | stock: 15 | description: 6-seater oak dining table with polished finish",
+    "word_count": 25
+  },
+  {
+    "chunk_id": "products__4",
+    "file": "products.csv",
+    "chunk_index": 4,
+    "text": "product_id: 5 | product_name: Leather Wallet | category: Accessories | price: 25.0 | stock: 200 | description: Men's genuine leather wallet with multiple compartments",
+    "word_count": 24
+  },
+  {
+    "chunk_id": "products__5",
+    "file": "products.csv",
+    "chunk_index": 5,
+    "text": "product_id: 6 | product_name: Wireless Headphones Pro | category: Electronics | price: 129.99 | stock: 45 | description: Noise-cancelling Bluetooth headphones with 30-hour battery life",
+    "word_count": 25
+  },
+  {
+    "chunk_id": "products__6",
+    "file": "products.csv",
+    "chunk_index": 6,
+    "text": "product_id: 7 | product_name: Kids Hoodie | category: Clothing | price: 29.99 | stock: 70 | description: Fleece hoodie for kids with kangaroo pocket and hood",
+    "word_count": 26
+  },
+  {
+    "chunk_id": "products__7",
+    "file": "products.csv",
+    "chunk_index": 7,
+    "text": "product_id: 8 | product_name: Digital Sports Watch | category: Accessories | price: 79.99 | stock: 60 | description: Water-resistant unisex digital watch with stopwatch and backlight",
+    "word_count": 26
+  },
+  {
+    "chunk_id": "products__8",
+    "file": "products.csv",
+    "chunk_index": 8,
+    "text": "product_id: 9 | product_name: Microwave Oven 900W | category: Electronics | price: 189.0 | stock: 25 | description: Compact microwave oven with grill and auto-cook features",
+    "word_count": 26
+  },
+  {
+    "chunk_id": "products__9",
+    "file": "products.csv",
+    "chunk_index": 9,
+    "text": "product_id: 10 | product_name: Gaming Chair | category: Furniture | price: 159.0 | stock: 20 | description: Ergonomic gaming chair with adjustable height and lumbar support",
+    "word_count": 26
+  },
+  {
+    "chunk_id": "products__10",
+    "file": "products.csv",
+    "chunk_index": 10,
+    "text": "product_id: 11 | product_name: Men's Formal Shirt | category: Clothing | price: 34.99 | stock: 90 | description: Slim-fit cotton formal shirt available in white and blue",
+    "word_count": 27
+  },
+  {
+    "chunk_id": "products__11",
+    "file": "products.csv",
+    "chunk_index": 11,
+    "text": "product_id: 12 | product_name: Women's Handbag | category: Accessories | price: 49.99 | stock: 150 | description: Faux leather handbag with multiple compartments and adjustable strap",
+    "word_count": 26
+  },
+  {
+    "chunk_id": "products__12",
+    "file": "products.csv",
+    "chunk_index": 12,
+    "text": "product_id: 13 | product_name: Laptop Pro 14 | category: Electronics | price: 899.0 | stock: 18 | description: 14-inch lightweight laptop with Intel i7 processor and 16GB RAM",
+    "word_count": 28
+  },
+  {
+    "chunk_id": "products__13",
+    "file": "products.csv",
+    "chunk_index": 13,
+    "text": "product_id: 14 | product_name: Office Desk | category: Furniture | price: 199.0 | stock: 25 | description: Compact wooden office desk with drawers and cable management",
+    "word_count": 26
+  },
+  {
+    "chunk_id": "products__14",
+    "file": "products.csv",
+    "chunk_index": 14,
+    "text": "product_id: 15 | product_name: Men's Running Shorts | category: Clothing | price: 24.99 | stock: 110 | description: Quick-dry polyester shorts with elastic waistband",
+    "word_count": 24
+  },
+  {
+    "chunk_id": "products__15",
+    "file": "products.csv",
+    "chunk_index": 15,
+    "text": "product_id: 16 | product_name: Women's Heels | category: Footwear | price: 69.99 | stock: 55 | description: Stylish high-heel sandals available in red and black",
+    "word_count": 25
+  },
+  {
+    "chunk_id": "products__16",
+    "file": "products.csv",
+    "chunk_index": 16,
+    "text": "product_id: 17 | product_name: Bluetooth Speaker | category: Electronics | price: 59.99 | stock: 75 | description: Portable Bluetooth speaker with waterproof design",
+    "word_count": 23
+  },
+  {
+    "chunk_id": "products__17",
+    "file": "products.csv",
+    "chunk_index": 17,
+    "text": "product_id: 18 | product_name: Bookshelf 5-Tier | category: Furniture | price: 149.0 | stock: 22 | description: Modern wooden bookshelf with 5 spacious open shelves",
+    "word_count": 25
+  },
+  {
+    "chunk_id": "products__18",
+    "file": "products.csv",
+    "chunk_index": 18,
+    "text": "product_id: 19 | product_name: Men's Leather Belt | category: Accessories | price: 19.99 | stock: 180 | description: Adjustable genuine leather belt with metal buckle",
+    "word_count": 25
+  },
+  {
+    "chunk_id": "products__19",
+    "file": "products.csv",
+    "chunk_index": 19,
+    "text": "product_id: 20 | product_name: Women's Winter Jacket | category: Clothing | price: 89.99 | stock: 40 | description: Waterproof insulated winter jacket with detachable hood",
+    "word_count": 25
+  },
+  {
+    "chunk_id": "refund_policy__0",
+    "file": "refund_policy.txt",
+    "chunk_index": 0,
+    "text": "Refunds are processed once returned items pass quality checks. The inspection process typically takes 2–3 business days after we receive the product. Refunds are then initiated to the original payment method within 5–7 days. For COD orders, customers must provide bank account details for transfers. Refund notifications are sent via email. If customers choose store credit instead, it is issued instantly after inspection and can be used on future purchases. Refund amounts exclude shipping fees unless the return is due to our error. Partial refunds may apply if items show minor wear but are still acceptable. In cases where returns are denied due to non-compliance, the item is shipped back to the customer at their expense. Customers may track refund status in their account dashboard. Please note, refund timelines may vary across banks and payment partners. For international orders, refunds are subject to currency exchange rates at the time of transaction reversal. In cases of promotional campaigns or bundled offers, refunds are recalculated to exclude free items or adjusted discounts.",
+    "word_count": 170
+  },
+  {
+    "chunk_id": "return_policy__0",
+    "file": "return_policy.txt",
+    "chunk_index": 0,
+    "text": "Our return policy is designed to give customers flexibility while protecting product quality. Customers may return items within 7 days of delivery if they are unused, in original packaging, and accompanied by proof of purchase. For clothing and footwear, tags must remain attached, and the product should not show signs of wear. Electronics, once activated or registered, may not be eligible for return unless they are defective. If the product is damaged during transit, customers should report it within 48 hours for immediate resolution. Refunds are processed back to the original payment method within 5–7 business days after the returned product passes quality checks. In certain cases, we may issue store credit instead of direct refunds. Please note that customized or personalized items are not eligible for return. To initiate a return, customers must log into their account, navigate to order history, and select “Request Return.” A prepaid shipping label will be generated. Items should be packed securely and dropped off at designated courier centers. If customers choose to arrange their own shipping, they must provide tracking details. Shipping charges are generally non-refundable, except where the error is ours. We reserve the right to deny returns that do not comply with policy conditions.",
+    "word_count": 203
+  },
+  {
+    "chunk_id": "shipping_policy__0",
+    "file": "shipping_policy.txt",
+    "chunk_index": 0,
+    "text": "We aim to deliver products quickly, safely, and at minimal cost. Orders are generally dispatched within 24–48 hours of placement, excluding weekends and public holidays. Delivery timelines vary by region: 2–3 days in metro areas, 4–7 days in tier-two cities, and up to 10 days for remote areas. All orders above $50 qualify for free shipping. Orders below this threshold attract a flat fee of $5. Express shipping is available at additional cost, reducing delivery to 1–2 days depending on the destination. Customers can track their shipments using order IDs on our website or mobile app. Packaging is designed to protect fragile items, and additional charges may apply for oversized goods. International shipping is supported for selected countries, and costs are calculated at checkout. Import duties, customs fees, or taxes in the destination country are the customer’s responsibility. If delivery attempts fail three times, the order will be canceled and refunded minus shipping charges. Delays due to weather, natural disasters, or courier issues are beyond our control, but we proactively notify customers of status changes. For environmentally conscious buyers, we offer an eco-delivery option with reduced packaging and consolidated shipping.",
+    "word_count": 190
+  },
+  {
+    "chunk_id": "size_guide__0",
+    "file": "size_guide.txt",
+    "chunk_index": 0,
+    "text": "Our clothing size guide is designed to help customers choose the right fit. Sizes are based on international standards but may vary slightly by brand. For men’s clothing: Small (S) corresponds to a chest size of 36 inches. Medium (M) is 40 inches. Large (L) is 44 inches. Extra Large (XL) is 48 inches. Waist sizes follow similar increments. For women’s clothing: S equals a bust size of 34 inches. M is 38 inches. L is 42 inches. XL is 46 inches. Shoes follow the standard US/UK/EU size charts, displayed on product pages for reference. Customers should measure themselves using a soft tape measure: chest/bust across the fullest part, waist at the natural curve, and hips around the widest area. For footwear, stand on a flat surface with heels against the wall and measure heel-to-toe length. Half sizes should round up. For kids, sizes are based on age and height, but we recommend measuring foot length for accuracy. If customers fall between sizes, we suggest choosing the larger option. Remember that cotton garments may shrink slightly after washing, while stretch fabrics allow flexibility.",
+    "word_count": 183
+  },
+  {
+    "chunk_id": "warranty_policy__0",
+    "file": "warranty_policy.txt",
+    "chunk_index": 0,
+    "text": "We provide warranties to ensure customers receive durable, high-quality products. All electronics carry a one-year limited warranty covering manufacturing defects but excluding physical damage, misuse, or water exposure. Furniture comes with a six-month warranty on manufacturing faults, such as defective joints or broken frames. Footwear and apparel warranties apply only to stitching defects reported within 30 days of purchase. Warranty claims must include proof of purchase and photos of the defect. Customers should contact support through their accounts, providing necessary details. Our service team will assess eligibility, and in some cases, request shipment of the faulty item for inspection. If the claim is approved, customers may receive a replacement, repair, or store credit. Certain items, such as batteries, chargers, and accessories, may carry shorter warranty periods, typically three months. Products repaired under warranty retain the original warranty period, not a new one. Please note, warranties are not transferable if the product is resold. For international customers, warranty coverage may be limited to replacement parts only. In the case of discontinued products, replacements may be offered with an equivalent or higher model at no additional cost. Abuse, improper maintenance, or third-party repairs void warranty coverage.",
+    "word_count": 194
+  }
+]

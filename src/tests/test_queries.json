@@ -1,0 +1,12 @@
+[
+  {"query": "What is your return policy?", "expected_action": "ANSWER_FROM_KB", "category": "KB-only"},
+  {"query": "Do you offer refunds for customized items?", "expected_action": "ANSWER_FROM_KB", "category": "Edge"},
+  {"query": "Price of EchoPhone X?", "expected_action": "CALL_TOOL", "category": "API-only"},
+  {"query": "Is EchoPhone X in stock?", "expected_action": "CALL_TOOL", "category": "API-only"},
+  {"query": "Is EchoPhone X in stock and what is the return policy if I return it?", "expected_action": "CALL_TOOL", "category": "Mixed"},
+  {"query": "Price of NonExistent Gadget?", "expected_action": "CALL_TOOL", "category": "Unknown"},
+  {"query": "Do you refund custmized items?", "expected_action": "ANSWER_FROM_KB", "category": "Typos"},
+  {"query": "Return policie timeframe?", "expected_action": "ANSWER_FROM_KB", "category": "Typos"},
+  {"query": "EchoPhone price please", "expected_action": "CALL_TOOL", "category": "Ambiguous"},
+  {"query": "Is the UltraPods available and what's your cancellation window?", "expected_action": "CALL_TOOL", "category": "Mixed"}
+]

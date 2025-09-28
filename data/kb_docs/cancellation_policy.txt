@@ -1,0 +1,19 @@
+Orders can be canceled within 12 hours of placement before dispatch.
+
+To cancel, customers must log into their account, select the order, and click “Cancel.”
+
+Once dispatched, cancellation is not possible, but the product may still be eligible for return.
+
+Prepaid orders canceled within the time limit are refunded automatically to the original payment method within 3–5 business days. COD cancellations do not involve refunds but prevent future collection attempts.
+
+For partial order cancellations, remaining items are shipped normally, and refunds issued accordingly.
+
+If a promotional discount was applied, cancellation may affect eligibility, and refunds are adjusted.
+
+We reserve the right to cancel orders in case of payment failure, suspected fraud, or inventory unavailability. Customers will be notified via email and SMS in such cases.
+
+In rare scenarios, delays in processing refunds may occur due to bank holidays or third-party payment processor issues.
+
+For subscription products or recurring deliveries, cancellation must be requested at least 48 hours before the next billing cycle.
+
+Customers are encouraged to check order status before submitting cancellation requests.

@@ -1,0 +1,19 @@
+We support multiple payment methods for customer convenience.
+
+These include credit cards (Visa, MasterCard, American Express), debit cards, UPI, PayPal, and net banking.
+
+For domestic customers, “Cash on Delivery” (COD) is available for orders under $200, subject to courier availability. International customers must pay through credit card or PayPal.
+
+Payments are processed through secure gateways compliant with PCI DSS standards. Once payment is confirmed, customers receive an email invoice along with order confirmation.
+
+If a payment fails, the system automatically retries twice before requiring manual intervention.
+
+Wallet options, such as Google Pay and Apple Pay, are accepted for eligible devices.
+
+We also support “Buy Now, Pay Later” services via select partners, subject to approval.
+
+Gift cards issued by our platform can be redeemed online during checkout; partial balances remain usable for future orders.
+
+Customers can save cards securely on file for faster checkout, protected with encryption and two-factor authentication.
+
+Refunds are issued back to the original payment method, except COD orders, which receive refunds via bank transfer. Customers must ensure correct account details when submitting refund requests, as the company will not be liable for errors.

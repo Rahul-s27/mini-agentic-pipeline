@@ -1,0 +1,27 @@
+Output ONLY a single JSON object with the schema below and nothing else.
+Schema:
+{
+  "final_answer": "string",
+  "trace": [
+    {"step":"retrieve", "details":"..."},
+    {"step":"llm_decision", "details":"..."},
+    {"step":"tool_call", "details":"..."},
+    {"step":"llm_final", "details":"..."}
+  ],
+  "sources": ["return_policy.txt#chunk3","products.csv#p001"]
+}
+
+Constraints:
+- Keep final_answer concise and factual.
+- Include citations in sources using file#chunk format from KB or tool outputs when available.
+- The trace should be short, 1–2 lines per step.
+
+Inputs:
+- user_query:
+{{user_query}}
+
+- kb_context (verbatim text and source ids):
+{{kb_context}}
+
+- tool_response (if any):
+{{tool_response}}
