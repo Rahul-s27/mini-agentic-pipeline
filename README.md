@@ -28,7 +28,7 @@ graph TD
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/Rahul-s27/mini-agentic-pipeline
    cd mini-agentic-pipeline
    ```
 
@@ -107,7 +107,7 @@ To update a prompt:
   - Quality scores (manually added)
 
 ## Demo Video
-[Link to be added] - 5-8 minute walkthrough covering:
+https://drive.google.com/file/d/1jsroTaUxjSMW7ZOw4w_ls3QFetPtSAV8/view?usp=sharing - 5-8 minute walkthrough covering:
 - System architecture
 - Data setup
 - Live queries (KB, API, mixed)
